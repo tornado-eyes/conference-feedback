@@ -35,7 +35,8 @@
 | 2026-11-11 | [Google Workspace と AI で実現する新しい働き方 〜日常業務をスマートにする AI エージェント活用術〜](https://cloudonair.withgoogle.com/events/essentials-26q4november) | |
 | 2026-11-18 | [Google Cloud Data & AI Summit ’26 Fall](https://cloudonair.withgoogle.com/events/data-ai-summit-26f) | [参加セッションサマリ](https://github.com/tornado-eyes/conference-feedback/blob/main/events/2026/2026-11-18-google-cloud-data-ai-summit-26/2026-11-18-google-cloud-data-ai-summit-26-summary.md) |
 | 2026-11-19 | [Salesforce World Tour Tokyo](https://www.salesforce.com/jp/events/world-tour/tokyo/)| [参加セッションサマリ](https://github.com/tornado-eyes/conference-feedback/blob/main/events/2026/2026-11-19-Salesforce-world-tour-tokyo/2026-11-19-salesforce-world-tour-tokyo-summary.md) |
-| 2026-11-19 | [Kong API+AI Summit Japan 2026](https://www.kong-api-aisummitjapan2026.com/)| |
+| 2026-11-19 | [Kong API+AI Summit Japan 2026](https://www.kong-api-aisummitjapan2026.com/)| [参加セッションサマリ](https://github.com/tornado-eyes/conference-feedback/blob/main/events/2026/2026-11-19-kong-api+ai-summit-japan-2026/2026-11-19-kong-api+ai-summit-japan-summary.md) |
+| 2026-12-04 | [AWS Black Belt Online Seminar - re:Invent 2026 アップデート速報](https://pages.awscloud.com/blackbelt-online-seminar-reinvent-recap-2026.html)| |
 
 ---
 
