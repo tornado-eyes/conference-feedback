@@ -39,5 +39,5 @@
 [9] Simplified external tool integration for AgentCore harness is now available in preview  
 <https://aws.amazon.com/jp/about-aws/whats-new/2026/11/agentcore-connections-preview/>  
 [10] AWS Black Belt Online Seminar - re:Invent 2026 アップデート速報  
-<https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2026_AWS-reInvent-Recap_publish.pdf/>
+<https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2026_AWS-reInvent-Recap_publish.pdf>
 
